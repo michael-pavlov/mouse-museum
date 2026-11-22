@@ -164,6 +164,7 @@
 .salemon .platforms{gap:20px 28px;width:100%;max-width:1280px}
 .salemon .platform-logo{min-width:90px;min-height:48px;display:flex;align-items:center;justify-content:center}
 .salemon .platform-logo img{max-width:120px;object-fit:contain;height:32px}
+.salemon .platform-ricardo img{max-width:124px;height:27px}
 .salemon .platform-meshok{gap:6px;font-size:22px;font-weight:500;line-height:1;color:#252723}
 .salemon .platform-meshok img{width:36px;height:36px}
 @media(max-width:700px){.salemon .platforms{gap:18px 24px}.salemon .platform-logo{width:100%;min-width:0}.salemon .platform-logo:last-child:nth-child(odd){grid-column:1 / -1}.salemon .platform-logo img{max-width:115px}}
