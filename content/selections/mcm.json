@@ -23,7 +23,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0518.webp"
+      "photo": "assets/selections/mcm/f5ab977c74203c72668a3926cafccb91.webp"
     },
     {
       "kind": "photo",
@@ -40,7 +40,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0521.webp"
+      "photo": "assets/selections/mcm/39a2be75c7f1dd80a2c910f40d6eb4de.webp"
     },
     {
       "kind": "photo",
@@ -57,7 +57,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_1284.webp"
+      "photo": "assets/selections/mcm/46860afb44b793441a4fd46c33ec0e31.webp"
     },
     {
       "kind": "photo",
@@ -74,7 +74,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0519.webp"
+      "photo": "assets/selections/mcm/3989f9ceaa5e82d5c474bafaf10cafb3.webp"
     },
     {
       "kind": "photo",
@@ -91,7 +91,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0520.webp"
+      "photo": "assets/selections/mcm/1caf9f5aebb8f742770c97f331c72bbf.webp"
     },
     {
       "kind": "photo",
@@ -108,7 +108,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0522.webp"
+      "photo": "assets/selections/mcm/4392cd4dcdc6cf7ff6318f493cb8ce25.webp"
     },
     {
       "kind": "photo",
@@ -125,7 +125,24 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0523.webp"
+      "photo": "assets/selections/mcm/ca92331c60253851f48a9309c76ff842.webp"
+    },
+    {
+      "kind": "photo",
+      "text": {
+        "ru": "",
+        "en": ""
+      },
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "year": "",
+      "credit": {
+        "ru": "",
+        "en": ""
+      },
+      "photo": "assets/selections/mcm/062e9d8e5b961e8c24da995b3b48a3b5.webp"
     },
     {
       "kind": "photo",
@@ -142,7 +159,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0525.webp"
+      "photo": "assets/selections/mcm/3d4088bdaada89489f543e0df0e2e317.webp"
     },
     {
       "kind": "photo",
@@ -159,7 +176,24 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0528.webp"
+      "photo": "assets/selections/mcm/a10a077f5045816d0e49b5b78b1a62c6.webp"
+    },
+    {
+      "kind": "photo",
+      "text": {
+        "ru": "",
+        "en": ""
+      },
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "year": "",
+      "credit": {
+        "ru": "",
+        "en": ""
+      },
+      "photo": "assets/selections/mcm/4124b18cb3283bf7e96d9526e558a329.webp"
     },
     {
       "kind": "photo",
@@ -193,7 +227,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_7628.webp"
+      "photo": "assets/selections/mcm/669a125aba703c83cc4fa44d8bdf1062.webp"
     },
     {
       "kind": "photo",
@@ -227,7 +261,7 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/86a9818.webp"
+      "photo": "assets/selections/mcm/1b251312273c2dfa546e6ae21b506fb7.webp"
     },
     {
       "kind": "photo",
@@ -244,10 +278,10 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/mcm/img_0554.webp"
+      "photo": "assets/selections/mcm/dbd51a8d42d6fb25d3c023aa235d79f9.webp"
     }
   ],
   "date": "2026-11-20T14:40:00+03:00",
-  "slug": "mcm",
-  "listed": false
+  "listed": false,
+  "slug": "mcm"
 }

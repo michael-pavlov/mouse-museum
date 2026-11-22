@@ -10,11 +10,11 @@
   "entries": [
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -27,11 +27,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -44,11 +44,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -61,11 +61,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -78,11 +78,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -95,11 +95,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -112,11 +112,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -129,11 +129,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -146,11 +146,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -163,11 +163,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -180,11 +180,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -193,15 +193,15 @@
         "ru": "",
         "en": ""
       },
-      "photo": "assets/selections/military-avionics-space-boards/img_7628.webp"
+      "photo": "assets/selections/military-avionics-space-boards/b0603d85143adb212463342dd85f7807.webp"
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -214,11 +214,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -231,11 +231,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -248,11 +248,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -265,11 +265,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -282,11 +282,11 @@
     },
     {
       "kind": "photo",
-      "title": {
+      "text": {
         "ru": "",
         "en": ""
       },
-      "text": {
+      "title": {
         "ru": "",
         "en": ""
       },
@@ -296,9 +296,26 @@
         "en": ""
       },
       "photo": "assets/selections/military-avionics-space-boards/photo_2025-06-29_17-42-10.webp"
+    },
+    {
+      "kind": "photo",
+      "text": {
+        "ru": "",
+        "en": ""
+      },
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "year": "",
+      "credit": {
+        "ru": "",
+        "en": ""
+      },
+      "photo": "assets/selections/military-avionics-space-boards/484c0f3568ce37c111081f03c1dce83b.webp"
     }
   ],
   "date": "2026-11-20T15:50:00+03:00",
-  "slug": "military-avionics-space-boards",
-  "listed": false
+  "listed": false,
+  "slug": "military-avionics-space-boards"
 }
