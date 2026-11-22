@@ -66,12 +66,12 @@ class JournalTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError,'Missing Markdown file reference'):
             self.render_text('![Missing](../../../assets/posts/missing-photo.webp)')
 
-    def test_unlisted_selections_are_direct_links_only(self):
-        hidden = ('mcm', 'military-avionics-space-boards', 'processors-and-processor-boards')
+    def test_hardware_selections_are_listed_in_the_journal(self):
+        shown = ('mcm', 'military-avionics-space-boards', 'processors-and-processor-boards', 'ferrite-core-memory')
         for language in ('en', 'ru'):
             index = (ROOT/'dist'/language/'journal'/'index.html').read_text()
-            for slug in hidden:
-                self.assertNotIn(f'{slug}/index.html', index)
+            for slug in shown:
+                self.assertIn(f'{slug}/index.html', index)
                 page = (ROOT/'dist'/language/'journal'/slug/'index.html').read_text()
                 self.assertEqual(page.count('<h1>'), 1)
 
