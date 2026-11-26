@@ -1,0 +1,128 @@
+{
+  "id": "MP-0326",
+  "slug": "new-idea-niebtl-s-326",
+  "title": {
+    "ru": "New idea NIEBTL-S",
+    "en": "New idea NIEBTL-S"
+  },
+  "source": "",
+  "sourceProperties": {},
+  "photos": [
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-4fefeb267714947707adead1af2ebd8d.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-4fefeb267714947707adead1af2ebd8d-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-4fefeb267714947707adead1af2ebd8d.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1033441,
+      "sha256": "7d0684f69e01b546b5530e910e1cd006f6a2946cc2282d0773f6b605836a19f8"
+    },
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-557d36279651950f8991b82c26b2cbc9.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-557d36279651950f8991b82c26b2cbc9-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-557d36279651950f8991b82c26b2cbc9.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 986072,
+      "sha256": "49955c632f2045e6dc5227736798a25657bb98684678b1a66a715a760e66829a"
+    },
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-6e2de4ee0840f0735ca1d5efab60d3f6.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-6e2de4ee0840f0735ca1d5efab60d3f6-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-6e2de4ee0840f0735ca1d5efab60d3f6.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1105993,
+      "sha256": "9783a0b658b27c7c97c7ca537767e99cb6a88ffa332a8bc9aef189c8d9f33621"
+    },
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-1b6ed7065f5d6664fb563249b2673e11.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-1b6ed7065f5d6664fb563249b2673e11-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-1b6ed7065f5d6664fb563249b2673e11.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 990130,
+      "sha256": "de2d84816371d436c4093da17dd5b70582d2a69a6e7812a88a1263fa143469e4"
+    },
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-967838ad9148aaedb2cc74b3efbc8498.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-967838ad9148aaedb2cc74b3efbc8498-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-967838ad9148aaedb2cc74b3efbc8498.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1863387,
+      "sha256": "4c9554ffadea3572d867dd6a8927f0cd44f495fa2f1b8e0a38abb7b0f3dde310"
+    },
+    {
+      "file": "assets/photos/new-idea-niebtl-s-326/upload-58c76f52dcb7fb686a58aa77e6bec3fe.webp",
+      "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-58c76f52dcb7fb686a58aa77e6bec3fe-thumb.webp",
+      "original": "assets/photos/new-idea-niebtl-s-326/originals/upload-58c76f52dcb7fb686a58aa77e6bec3fe.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1542656,
+      "sha256": "87067dd51c4014f135db7d90bdad260e8d381f35af222865a3c36b25b2a563af"
+    }
+  ],
+  "thumbnail": "assets/photos/new-idea-niebtl-s-326/upload-4fefeb267714947707adead1af2ebd8d-thumb.webp",
+  "order": 321,
+  "manufacturer": {
+    "ru": "New Idea Electronic",
+    "en": "New Idea Electronic"
+  },
+  "brand": "New Idea",
+  "year": 1991,
+  "tracking": {
+    "key": "ball",
+    "ru": "оптико-механический (классика)",
+    "en": "Optomechanical ball"
+  },
+  "interface": null,
+  "soviet": false,
+  "features": {
+    "ru": "",
+    "en": ""
+  },
+  "description": {
+    "ru": "",
+    "en": ""
+  },
+  "notes": {
+    "ru": "",
+    "en": ""
+  },
+  "sourceTitle": "New idea NIEBTL-S",
+  "whereToSee": {
+    "ru": "Local",
+    "en": "Local"
+  },
+  "boardManufacturer": {
+    "ru": "",
+    "en": ""
+  },
+  "channelPost": [],
+  "externalLinks": []
+}
