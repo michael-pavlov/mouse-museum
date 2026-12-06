@@ -1,0 +1,73 @@
+{
+  "id": "local-457574ee8c6a",
+  "slug": "opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom",
+  "title": {
+    "ru": "Оптическая мышь 1982 года, которая умела вращать курсором",
+    "en": "The 1982 Optical Mouse That Could Track Rotation"
+  },
+  "date": "2026-12-06T01:48",
+  "source": "",
+  "excerpt": {
+    "ru": "Разбираем Mouse Systems M1",
+    "en": "Inside the Mouse Systems M1"
+  },
+  "photos": [
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/54d66084698f0a3a564e761b13ad848f.webp",
+      "source": "",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/a55b7077f2cbd3f4bbb3a7a5114bdfa1.webp",
+      "source": "",
+      "width": 640,
+      "height": 400
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/c327746c85e6e5b74fe93d1de803b20d.webp",
+      "source": "",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/8e8456b780a2171c163cc0c22df1d432.webp",
+      "source": "",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/e2883245b0bf7632dd1c832faaabbef2.webp",
+      "source": "",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/c740b105417ac681b134bee646149378.webp",
+      "source": "",
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "file": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/7e74a86f2f06eaaee26cec64081817a1.webp",
+      "source": "",
+      "width": 750,
+      "height": 444
+    }
+  ],
+  "cover": "assets/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/54d66084698f0a3a564e761b13ad848f.webp",
+  "relatedItems": [
+    "visicorp-m1-322",
+    "mouse-systems-m2-32"
+  ],
+  "category": "stories",
+  "translationNote": {
+    "ru": "",
+    "en": "Translated from the original Russian article."
+  },
+  "bodyFiles": {
+    "ru": "content/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/ru.md",
+    "en": "content/posts/opticheskaya-mysh-1982-goda-kotoraya-umela-vrashchat-kursorom/en.md"
+  },
+  "listed": true
+}
