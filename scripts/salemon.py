@@ -1,4 +1,4 @@
-"""Render the unlisted collector landing with the shared bilingual museum shell."""
+"""Render the marketplace monitoring landing with the bilingual museum shell."""
 import posixpath
 import re
 
@@ -21,11 +21,11 @@ def build(root, out, items, shell, asset):
         head = (
             f'<link rel="stylesheet" href="{asset(path, "assets/salemon.css")}">'
         )
-        title = ('SaleMonitor — уведомления о новых объявлениях' if language == 'ru'
-                 else 'SaleMonitor — new listing alerts')
-        description = ('Новые объявления по вашему запросу в Telegram. SaleMonitor проверяет поиск каждые 10, 30 или 60 секунд.'
+        title = ('Мониторинг объявлений eBay, Allegro и других площадок — SaleMonitor' if language == 'ru'
+                 else 'eBay, Allegro & marketplace listing alerts — SaleMonitor')
+        description = ('Уведомления о новых объявлениях eBay, Allegro, Kleinanzeigen, Ricardo и других площадок в Telegram. Проверка поиска каждые 10, 30 или 60 секунд.'
                        if language == 'ru' else
-                       'Get new listings matching your search in Telegram. SaleMonitor checks every 10, 30 or 60 seconds.')
+                       'Get new listing alerts from eBay, Allegro, Kleinanzeigen, Ricardo and other marketplaces in Telegram. Search checks every 10, 30 or 60 seconds.')
         shell(path, language, title, description, body,
               paths['en' if language == 'ru' else 'ru'], lisa['photos'][0]['file'],
               extra_head=head, body_class='salemon')

@@ -176,3 +176,18 @@
 /* Keep the first screen complete on shorter laptop viewports. */
 @media(min-width:851px) and (max-height:800px){.salemon .phone-device{zoom:.58}.salemon .hero h1{font-size:clamp(36px,4vw,52px)}}
 @media(min-width:851px) and (max-height:700px){.salemon .phone-device{zoom:.5}}
+
+/* Match the long Kleinanzeigen wordmark to the other marketplace names. */
+.salemon .platform-logo.platform-kleinanzeigen img{width:180px;max-width:100%;height:auto}
+@media(max-width:700px){.salemon .platform-kleinanzeigen{grid-column:1 / -1}}
+
+.salemon .platform-logo.platform-marktplaats img{width:180px;max-width:100%;height:auto}
+
+/* Visible marketplace guidance complements the logo row. */
+.salemon .marketplace-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px}
+.salemon .marketplace-grid article{min-width:0;padding-top:16px;border-top:1px solid var(--line)}
+.salemon .marketplace-grid h3{font-size:22px;margin-bottom:12px}
+.salemon .marketplace-grid p{font-size:16px;line-height:1.6;margin-bottom:0}
+.salemon .marketplace-guide .marketplace-note{font-size:14px;max-width:900px;margin:24px 0 0}
+@media(max-width:1000px){.salemon .marketplace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.salemon .marketplace-grid{grid-template-columns:minmax(0,1fr);gap:24px}}
