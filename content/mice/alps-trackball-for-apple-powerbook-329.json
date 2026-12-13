@@ -1,0 +1,102 @@
+{
+  "id": "MP-0329",
+  "slug": "alps-trackball-for-apple-powerbook-329",
+  "title": {
+    "ru": "Alps Trackball for Apple PowerBook",
+    "en": "Alps Trackball for Apple PowerBook"
+  },
+  "source": "",
+  "sourceProperties": {},
+  "photos": [
+    {
+      "file": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-791386b762f07e9be68da30dc20272d8.webp",
+      "thumbnail": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-791386b762f07e9be68da30dc20272d8-thumb.webp",
+      "original": "assets/photos/alps-trackball-for-apple-powerbook-329/originals/upload-791386b762f07e9be68da30dc20272d8.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1410634,
+      "sha256": "b304fa14180721672ef59349abdb5d16bcd4908f46ed4845ae8a846d5acbb803"
+    },
+    {
+      "file": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-825acaa81b2dbeda216ceb0e575afe4c.webp",
+      "thumbnail": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-825acaa81b2dbeda216ceb0e575afe4c-thumb.webp",
+      "original": "assets/photos/alps-trackball-for-apple-powerbook-329/originals/upload-825acaa81b2dbeda216ceb0e575afe4c.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1532935,
+      "sha256": "8f7241766dd5bc811da1e3920151b57c125b3ef47a714c245abf8da0c9d0876d"
+    },
+    {
+      "file": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-56e4d8162835b88f35d3db7f40aaba90.webp",
+      "thumbnail": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-56e4d8162835b88f35d3db7f40aaba90-thumb.webp",
+      "original": "assets/photos/alps-trackball-for-apple-powerbook-329/originals/upload-56e4d8162835b88f35d3db7f40aaba90.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1643657,
+      "sha256": "cd849aacf98e43f50976e064e7c526b2e9852a7a3577933a785e9236caef8ce3"
+    },
+    {
+      "file": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-fec96af33b2512d1840ae9903082ac9e.webp",
+      "thumbnail": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-fec96af33b2512d1840ae9903082ac9e-thumb.webp",
+      "original": "assets/photos/alps-trackball-for-apple-powerbook-329/originals/upload-fec96af33b2512d1840ae9903082ac9e.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1851371,
+      "sha256": "54e8b7817e4eb3155341904732771491050b2441fa3eb009b8e450aeb2c7f721"
+    }
+  ],
+  "thumbnail": "assets/photos/alps-trackball-for-apple-powerbook-329/upload-791386b762f07e9be68da30dc20272d8-thumb.webp",
+  "order": 324,
+  "manufacturer": {
+    "ru": "Alps",
+    "en": "Alps"
+  },
+  "brand": "Alps",
+  "year": 1992,
+  "tracking": {
+    "key": "ball",
+    "ru": "оптико-механический (классика)",
+    "en": "Optomechanical ball"
+  },
+  "interface": null,
+  "soviet": false,
+  "features": {
+    "ru": "",
+    "en": ""
+  },
+  "description": {
+    "ru": "",
+    "en": ""
+  },
+  "notes": {
+    "ru": "",
+    "en": ""
+  },
+  "sourceTitle": "Alps Trackball for Apple PowerBook",
+  "whereToSee": {
+    "ru": "Local",
+    "en": "Local"
+  },
+  "boardManufacturer": {
+    "ru": "",
+    "en": ""
+  },
+  "channelPost": [],
+  "externalLinks": []
+}

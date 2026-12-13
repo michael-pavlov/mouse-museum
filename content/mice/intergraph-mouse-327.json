@@ -1,0 +1,180 @@
+{
+  "id": "MP-0327",
+  "slug": "intergraph-mouse-327",
+  "title": {
+    "ru": "Intergraph Mouse",
+    "en": "Intergraph Mouse"
+  },
+  "source": "",
+  "sourceProperties": {},
+  "photos": [
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-0bef87d229e3a41ad385a8adfc4c89a2.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-0bef87d229e3a41ad385a8adfc4c89a2-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-0bef87d229e3a41ad385a8adfc4c89a2.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1715836,
+      "sha256": "1f8ee16a01f59cb55c0dfdbfbfc74b3f77be63cbd0db643104a539ca55d55534"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-686fbbbc9b0477d8179d8cd71d70a3c7.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-686fbbbc9b0477d8179d8cd71d70a3c7-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-686fbbbc9b0477d8179d8cd71d70a3c7.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1566065,
+      "sha256": "1822aaf8d1c361fee83d855a8e7b80e141d0465b58e4c581194736ce386f5a7a"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-b62c26941869bc801c774c5f63e24d10.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-b62c26941869bc801c774c5f63e24d10-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-b62c26941869bc801c774c5f63e24d10.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1743253,
+      "sha256": "691df797a549c6bda839382e5677522e64069a455100c2a4fb7abce4e2bd6ab8"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-1f184c626788e966f093533a78e75801.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-1f184c626788e966f093533a78e75801-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-1f184c626788e966f093533a78e75801.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1944473,
+      "sha256": "2fc6311f7845454c8ca2adb2d2129e2c09cb456cdb067e25af81ee76df0cbc61"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-c127a158f3faa9a0311ea0265c183a23.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-c127a158f3faa9a0311ea0265c183a23-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-c127a158f3faa9a0311ea0265c183a23.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1931420,
+      "sha256": "19176775f50aba7c2941e68f6c6486fa6de9d75f60c1282059e3f644e39bf307"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-5b8bf3da288237994a2b9f0ec3592f47.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-5b8bf3da288237994a2b9f0ec3592f47-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-5b8bf3da288237994a2b9f0ec3592f47.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2294072,
+      "sha256": "257031d968bdf4af006f3ed600ea3939ccb6ca3a94c1d97680adf145cb32b680"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-d1c24881c6b74e5a77d02c51e4d9c9a4.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-d1c24881c6b74e5a77d02c51e4d9c9a4-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-d1c24881c6b74e5a77d02c51e4d9c9a4.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2022424,
+      "sha256": "30e9f9f0cc4fa48b747ef55ae0d286ed569bf778daf855e277ef47dc08ff8070"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-85c047764a8ec1164ab1497f91714249.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-85c047764a8ec1164ab1497f91714249-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-85c047764a8ec1164ab1497f91714249.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1954787,
+      "sha256": "7934d14c48f17effd3dfd20108486ab40d18fb6e24ee494a704616ab89fbc2c1"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-ec2d9382d7dfb6f339ecf7955f142d2a.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-ec2d9382d7dfb6f339ecf7955f142d2a-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-ec2d9382d7dfb6f339ecf7955f142d2a.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1962612,
+      "sha256": "bf44e91ac0f0ee70fb02817b963bca5020278854fba9c6d59eda58d92e0aa3a4"
+    },
+    {
+      "file": "assets/photos/intergraph-mouse-327/upload-4d17ffd101586284655035cb00c74ed7.webp",
+      "thumbnail": "assets/photos/intergraph-mouse-327/upload-4d17ffd101586284655035cb00c74ed7-thumb.webp",
+      "original": "assets/photos/intergraph-mouse-327/originals/upload-4d17ffd101586284655035cb00c74ed7.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2305217,
+      "sha256": "0860c164029016f751cb6086404cb7394d0a1864d07cf751e9b4cae7b84158c7"
+    }
+  ],
+  "thumbnail": "assets/photos/intergraph-mouse-327/upload-0bef87d229e3a41ad385a8adfc4c89a2-thumb.webp",
+  "order": 322,
+  "manufacturer": {
+    "ru": "Intergraph",
+    "en": "Intergraph"
+  },
+  "brand": "Intergraph",
+  "year": 1991,
+  "tracking": {
+    "key": "potentiometer",
+    "ru": "На потенциометрах",
+    "en": "Potentiometers"
+  },
+  "interface": null,
+  "soviet": false,
+  "features": {
+    "ru": "",
+    "en": ""
+  },
+  "description": {
+    "ru": "",
+    "en": ""
+  },
+  "notes": {
+    "ru": "",
+    "en": ""
+  },
+  "sourceTitle": "Intergraph Mouse",
+  "whereToSee": {
+    "ru": "Local",
+    "en": "Local"
+  },
+  "boardManufacturer": {
+    "ru": "",
+    "en": ""
+  },
+  "channelPost": [],
+  "externalLinks": []
+}

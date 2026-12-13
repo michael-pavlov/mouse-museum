@@ -1,0 +1,102 @@
+{
+  "id": "MP-0328",
+  "slug": "demmel-vario-trackball-328",
+  "title": {
+    "ru": "Demmel Vario Trackball ",
+    "en": "Demmel Vario Trackball "
+  },
+  "source": "",
+  "sourceProperties": {},
+  "photos": [
+    {
+      "file": "assets/photos/demmel-vario-trackball-328/upload-ec6ee1731de8da8a6acf63185306fdd0.webp",
+      "thumbnail": "assets/photos/demmel-vario-trackball-328/upload-ec6ee1731de8da8a6acf63185306fdd0-thumb.webp",
+      "original": "assets/photos/demmel-vario-trackball-328/originals/upload-ec6ee1731de8da8a6acf63185306fdd0.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1828921,
+      "sha256": "457b91e62acf7d22d99fd6fd8e5ff414a7bd8e4f2fe728b6d6dc105e4fa6b791"
+    },
+    {
+      "file": "assets/photos/demmel-vario-trackball-328/upload-58f11eeb16773eda4020cbd4bb903a35.webp",
+      "thumbnail": "assets/photos/demmel-vario-trackball-328/upload-58f11eeb16773eda4020cbd4bb903a35-thumb.webp",
+      "original": "assets/photos/demmel-vario-trackball-328/originals/upload-58f11eeb16773eda4020cbd4bb903a35.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2335307,
+      "sha256": "052c5e7a04bd08ea66e9190526563bb6dafe3df2c6a90691ca4843968054708e"
+    },
+    {
+      "file": "assets/photos/demmel-vario-trackball-328/upload-0f03ed7ce1edf10947845bf29de211ee.webp",
+      "thumbnail": "assets/photos/demmel-vario-trackball-328/upload-0f03ed7ce1edf10947845bf29de211ee-thumb.webp",
+      "original": "assets/photos/demmel-vario-trackball-328/originals/upload-0f03ed7ce1edf10947845bf29de211ee.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1975469,
+      "sha256": "6be93ff27bb247d9a2268362d7fc6651e8dbd7eb0a4fa93f20db9bbc10ce05f9"
+    },
+    {
+      "file": "assets/photos/demmel-vario-trackball-328/upload-b5a20e869cb4bb5d1ee65e78465960c2.webp",
+      "thumbnail": "assets/photos/demmel-vario-trackball-328/upload-b5a20e869cb4bb5d1ee65e78465960c2-thumb.webp",
+      "original": "assets/photos/demmel-vario-trackball-328/originals/upload-b5a20e869cb4bb5d1ee65e78465960c2.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2243131,
+      "sha256": "d1e29a297e1460a61154ef5ff25e8b110d231a1f2db94cf58b8b9d1eebb7803f"
+    }
+  ],
+  "thumbnail": "assets/photos/demmel-vario-trackball-328/upload-ec6ee1731de8da8a6acf63185306fdd0-thumb.webp",
+  "order": 323,
+  "manufacturer": {
+    "ru": "Demmel AG",
+    "en": "Demmel AG"
+  },
+  "brand": "Demmel",
+  "year": 2014,
+  "tracking": {
+    "key": "ball",
+    "ru": "оптико-механический (классика)",
+    "en": "Optomechanical ball"
+  },
+  "interface": "USB",
+  "soviet": false,
+  "features": {
+    "ru": "",
+    "en": ""
+  },
+  "description": {
+    "ru": "",
+    "en": ""
+  },
+  "notes": {
+    "ru": "",
+    "en": ""
+  },
+  "sourceTitle": "Demmel Vario Trackball",
+  "whereToSee": {
+    "ru": "Local",
+    "en": "Local"
+  },
+  "boardManufacturer": {
+    "ru": "",
+    "en": ""
+  },
+  "channelPost": [],
+  "externalLinks": []
+}

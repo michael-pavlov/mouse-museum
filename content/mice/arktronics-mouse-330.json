@@ -1,0 +1,297 @@
+{
+  "id": "MP-0330",
+  "slug": "arktronics-mouse-330",
+  "title": {
+    "ru": "Arktronics Jane Mouse",
+    "en": "Arktronics Jane Mouse"
+  },
+  "source": "",
+  "sourceProperties": {},
+  "photos": [
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-fc4f4c77c84475b6c550b0e41e487e56.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-fc4f4c77c84475b6c550b0e41e487e56-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-fc4f4c77c84475b6c550b0e41e487e56.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1171373,
+      "sha256": "3c043900831dbd44286eaaeee2eb2b095379893db7b10659f3c4222bf78d171f"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-b77d3a10aa82b02a70c7ab0b09590b7f.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-b77d3a10aa82b02a70c7ab0b09590b7f-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-b77d3a10aa82b02a70c7ab0b09590b7f.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1230889,
+      "sha256": "5fb8c74640e9ba91a8b3b8bf8819ec14e978e92be8e0a4bfb77d51fddbb101e1"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-1daac3f677fd2ac9d1e5fae04ef53047.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-1daac3f677fd2ac9d1e5fae04ef53047-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-1daac3f677fd2ac9d1e5fae04ef53047.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1758667,
+      "sha256": "1bf2b1afe7ab7aca68989affc1c9002583275335c97e1dd3736e01463b4ee6a9"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-33d0465fa795c8d892fe6a169aedb3bf.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-33d0465fa795c8d892fe6a169aedb3bf-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-33d0465fa795c8d892fe6a169aedb3bf.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2037796,
+      "sha256": "7da693205eadfa93acae4bf2b23f15f6696539c2bb5da2b9868e1381f58ad9a5"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-678e20cf9ff1ba3951138e721ebda9cd.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-678e20cf9ff1ba3951138e721ebda9cd-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-678e20cf9ff1ba3951138e721ebda9cd.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2185774,
+      "sha256": "12c92eea7ca6e6d98c283964caf217444d83ec90f7953d5ec072977aefbc6032"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-b7d51b59d67cbfb58b71521a8ca7c8ea.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-b7d51b59d67cbfb58b71521a8ca7c8ea-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-b7d51b59d67cbfb58b71521a8ca7c8ea.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2221891,
+      "sha256": "59aa5772881ffcc21436e11da230d802eb0b2c609513489c132db083e1e20d46"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-f0aadd7258646dc136849af6731f406f.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-f0aadd7258646dc136849af6731f406f-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-f0aadd7258646dc136849af6731f406f.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2010569,
+      "sha256": "6ebc5295a728352684be9faac6c42cd74937522c70d3ef19f85f03faec097fe6"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-fea9b864e2450286b052dddaaedbdd93.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-fea9b864e2450286b052dddaaedbdd93-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-fea9b864e2450286b052dddaaedbdd93.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1794828,
+      "sha256": "080d595ad3b5bc29d7265c14c3fe17a09a2adaaf6f9930f5ca49e2d2ef0be395"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-3106a0dcbe7999dc31b72d421291380f.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-3106a0dcbe7999dc31b72d421291380f-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-3106a0dcbe7999dc31b72d421291380f.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1699160,
+      "sha256": "459686a175cc680e7e66a1cd100fb07919b15fa06e47197c31f5b84018a05508"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-6fe1fa36a21396371804840cdd8d3145.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-6fe1fa36a21396371804840cdd8d3145-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-6fe1fa36a21396371804840cdd8d3145.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1766743,
+      "sha256": "e3e5621281ad93191682d51ed86b84ef90934544ccfa4ffa9cda291f3a677b32"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-ea9576c7b4e09b57731d6fa6a18f6326.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-ea9576c7b4e09b57731d6fa6a18f6326-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-ea9576c7b4e09b57731d6fa6a18f6326.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2027982,
+      "sha256": "599ab5a798a4143dfc2d24e591bd7037ef64652360f742a2c0f36cbc8866898a"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-aadc2b6ad9c248f6f2cbad4192549878.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-aadc2b6ad9c248f6f2cbad4192549878-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-aadc2b6ad9c248f6f2cbad4192549878.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2626316,
+      "sha256": "81a3cf89924ea6716b2f5b4275f9f55fbee373084a62d728880f4e4186f90312"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-cc7610e33a49b537a3f6379bc617e455.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-cc7610e33a49b537a3f6379bc617e455-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-cc7610e33a49b537a3f6379bc617e455.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2319792,
+      "sha256": "cf02cebcec5a82b66f94fbaf0585b4ef9a88dd3d04cc0a3357d42d389851ea17"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-f580b3f9a32c027aaa2bc8abd768727b.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-f580b3f9a32c027aaa2bc8abd768727b-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-f580b3f9a32c027aaa2bc8abd768727b.png",
+      "source": "",
+      "caption": "",
+      "width": 1086,
+      "height": 1448,
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "originalBytes": 2238809,
+      "sha256": "ce66642f37d8868caca55090f8186c7f3902ee0e9b8ccd689bf5933f9418dabe"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-fde94ba28290cedc1103da35d0a43694.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-fde94ba28290cedc1103da35d0a43694-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-fde94ba28290cedc1103da35d0a43694.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2398689,
+      "sha256": "ab46aeb81bb7bba12db472a5f508334e6b9f2afc7c669535f6d19f6c33dedd2c"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-92f970a755ef4251e2c5bb63fd7d500b.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-92f970a755ef4251e2c5bb63fd7d500b-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-92f970a755ef4251e2c5bb63fd7d500b.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2623408,
+      "sha256": "ee936a3af97b031dd087edb1e279e193afb76ec1feacf2f9e29199af1462ae3b"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-c9da85eb74aad8b00fda9e96145519e5.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-c9da85eb74aad8b00fda9e96145519e5-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-c9da85eb74aad8b00fda9e96145519e5.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2240674,
+      "sha256": "0a84676f865121f6f8a6137a67d4b4357b4a4bdbaa73f6f42900284b80ad891a"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-9527d0a83233ca2b59925fc2aa18b30e.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-9527d0a83233ca2b59925fc2aa18b30e-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-9527d0a83233ca2b59925fc2aa18b30e.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1994773,
+      "sha256": "b773b23fbe21f75858cae574d4404e75736a5fe43c58d7a9e8c696c7ceeffa8e"
+    },
+    {
+      "file": "assets/photos/arktronics-mouse-330/upload-a158f6cb38981f7da29ee40c090d944d.webp",
+      "thumbnail": "assets/photos/arktronics-mouse-330/upload-a158f6cb38981f7da29ee40c090d944d-thumb.webp",
+      "original": "assets/photos/arktronics-mouse-330/originals/upload-a158f6cb38981f7da29ee40c090d944d.png",
+      "source": "",
+      "caption": "",
+      "width": 1448,
+      "height": 1086,
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1810818,
+      "sha256": "7df3aa3ec9615b509eb6ee88d84eadb0fc5e85a17e28ac069f1796e4c8b27cdb"
+    }
+  ],
+  "thumbnail": "assets/photos/arktronics-mouse-330/upload-fc4f4c77c84475b6c550b0e41e487e56-thumb.webp",
+  "order": 325,
+  "manufacturer": {
+    "ru": "Wico Corporation",
+    "en": "Wico Corporation"
+  },
+  "brand": "Arktronics",
+  "year": 1984,
+  "tracking": {
+    "key": "ball",
+    "ru": "оптико-механический (классика)",
+    "en": "Optomechanical ball"
+  },
+  "interface": null,
+  "soviet": false,
+  "features": {
+    "ru": "",
+    "en": ""
+  },
+  "description": {
+    "ru": "",
+    "en": ""
+  },
+  "notes": {
+    "ru": "",
+    "en": ""
+  },
+  "sourceTitle": "Arktronics Mouse",
+  "whereToSee": {
+    "ru": "Local",
+    "en": "Local"
+  },
+  "boardManufacturer": {
+    "ru": "",
+    "en": ""
+  },
+  "channelPost": [],
+  "externalLinks": []
+}
