@@ -2,8 +2,8 @@
   "id": "MP-0321",
   "slug": "protocol-select-cordless-321",
   "title": {
-    "ru": "Protocol Select Mouse",
-    "en": "Protocol Select Mouse"
+    "ru": "Practical Solutions The Cordless Mouse (Macintosh)",
+    "en": "Practical Solutions The Cordless Mouse (Macintosh)"
   },
   "source": "",
   "sourceProperties": {},
@@ -198,8 +198,8 @@
     "en": ""
   },
   "description": {
-    "ru": "Беспроводная мышь Protocol Select с отдельным приёмником. Основная кнопка расположена сверху, дополнительная — на боковой грани. Перемещение считывается шаром и двумя оптическими энкодерами, а питание мыши обеспечивают две батарейки AAA.\n\nПереднее оптическое окно мыши и тёмное окно приёмника указывают на инфракрасный канал связи. FCC ID HMA00-0019 связан с BMC Micro Industries Pte Ltd; на корпусе отмечено изготовление в Гонконге.",
-    "en": "The Protocol Select cordless mouse comes with a separate receiver. It has a top button and an additional side button. A ball and two optical encoders track movement, and two AAA cells power the mouse.\n\nThe front optical window and the receiver’s dark window suggest an infrared link. FCC ID HMA00-0019 identifies BMC Micro Industries Pte Ltd as the grantee; the case states manufacture in Hong Kong."
+    "ru": "Practical Solutions The Cordless Mouse — одна из ранних коммерческих беспроводных компьютерных мышей, представленная в 1989 году американской компанией Practical Solutions. Устройство производилось компанией BMC Micro Industries и выпускалось в нескольких модификациях для Apple Macintosh, Atari ST и Commodore Amiga. Представленный экземпляр является однокнопочной версией для Macintosh, совместимой как с интерфейсом ADB, так и с более ранними моделями компьютеров Apple через переходник. Для передачи данных мышь использует модулированный инфракрасный сигнал, принимаемый отдельным проводным приёмником. Оптико-механическая система обеспечивает разрешение 200 CPI и скорость отслеживания до 600 мм/с. Мышь питается от двух батареек AAA, оснащена встроенным ускорением курсора, дополнительной боковой кнопкой и двумя режимами энергосбережения. Регистрация FCC от 12 сентября 1989 года и датировка электронных компонентов подтверждают раннее происхождение экземпляра. Аналогичные мыши продавались также под собственным брендом BMC.",
+    "en": "The Practical Solutions Cordless Mouse is an early commercial wireless computer mouse introduced in 1989 by Practical Solutions, Inc., an American computer peripheral company based in Tucson, Arizona. Manufactured by BMC Micro Industries, the mouse was available in versions for Apple Macintosh, Atari ST, and Commodore Amiga. This particular example is the single-button Macintosh version, compatible with both ADB and earlier Macintosh mouse interfaces through an adapter. The mouse communicates with a separate wired receiver using a modulated infrared beam. Its optomechanical tracking mechanism provides a resolution of 200 CPI and a tracking speed of up to 600 mm/s. Powered by two AAA batteries, the mouse features built-in cursor acceleration, an auxiliary side button, and two power-saving sleep modes. The FCC authorization dated September 12, 1989, and the date codes on its electronic components support the early dating of this example. Similar mice were also marketed under BMC's own brand."
   },
   "notes": {
     "ru": "",
